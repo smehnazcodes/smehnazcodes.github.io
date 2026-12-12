@@ -19,7 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="vendor/al-folio/main.css?v=31">
-    <link rel="stylesheet" href="style.css?v=37">
+    <link rel="stylesheet" href="style.css?v=38">
     <script src="main.js?v=35" defer></script>
     <script src="globe.js?v=31" defer></script>
 </head>
@@ -129,10 +129,6 @@
             <ol class="honor-entries" role="list">
                 <li class="honor-entry">
                     <div class="honor-media">
-                        <picture>
-                            <source media="(prefers-reduced-motion: reduce)" srcset="assets/honors/phuket-team.webp">
-                            <img class="honor-photo" src="assets/honors/phuket.gif" alt="Bangladesh's team at the Phuket Olympiad and a portrait of Samia Mehnaz" width="480" height="300" loading="lazy">
-                        </picture>
                         <video class="honor-video" data-autoplay-in-view="2" controls muted playsinline preload="none" width="640" height="368" poster="assets/honors/athensvideo-poster.webp" src="assets/honors/athensvideo.mp4" aria-label="Assistive robotics demonstration"></video>
                     </div>
                     <div class="honor-detail">
@@ -150,7 +146,8 @@
                     </div>
                     <div class="honor-location">
                         <img src="assets/honors/map-phuket.webp" alt="" width="780" height="700" loading="lazy">
-                        <span>Phuket, Thailand</span>
+                        <div class="honor-medals" aria-hidden="true"><span>&#129351;</span></div>
+                        <span class="honor-location-label">Phuket, Thailand</span>
                     </div>
                 </li>
                 <li class="honor-entry">
@@ -175,7 +172,8 @@
                     </div>
                     <div class="honor-location">
                         <img src="assets/honors/map-athens.webp" alt="" width="780" height="700" loading="lazy">
-                        <span>Athens, Greece</span>
+                        <div class="honor-medals" aria-hidden="true"><span>&#129352;</span></div>
+                        <span class="honor-location-label">Athens, Greece</span>
                     </div>
                 </li>
                 <li class="honor-entry">
@@ -189,7 +187,8 @@
                     </div>
                     <div class="honor-location">
                         <img src="assets/honors/map-dhaka.webp" alt="" width="780" height="700" loading="lazy">
-                        <span>Dhaka, Bangladesh</span>
+                        <div class="honor-medals" aria-hidden="true"><span>&#129352;</span><span>&#129353;</span></div>
+                        <span class="honor-location-label">Dhaka, Bangladesh</span>
                     </div>
                 </li>
                 <li class="honor-entry">
@@ -204,7 +203,7 @@
                     </div>
                     <div class="honor-location">
                         <img src="assets/honors/map-lubbock.webp" alt="" width="780" height="700" loading="lazy">
-                        <span>Lubbock, Texas</span>
+                        <span class="honor-location-label">Lubbock, Texas</span>
                     </div>
                 </li>
                 <li class="honor-entry">
@@ -219,7 +218,7 @@
                     </div>
                     <div class="honor-location">
                         <img src="assets/honors/map-dhaka.webp" alt="" width="780" height="700" loading="lazy">
-                        <span>Dhaka, Bangladesh</span>
+                        <span class="honor-location-label">Dhaka, Bangladesh</span>
                     </div>
                 </li>
             </ol>

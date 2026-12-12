@@ -381,7 +381,18 @@
     object-fit: contain;
     mask-image: linear-gradient(to right, transparent 3%, #000 56%);
 }
-.honor-location span {
+.honor-medals {
+    position: absolute;
+    top: 50%;
+    left: .95rem;
+    display: flex;
+    align-items: center;
+    transform: translateY(-50%);
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    line-height: 1;
+}
+.honor-medals span + span { margin: .28em 0 0 -.24em; }
+.honor-location-label {
     position: relative;
     align-self: center;
     margin-top: 5rem;
@@ -396,11 +407,13 @@
     .honor-entry { grid-template-columns: minmax(0, 1fr) minmax(0, .52fr); gap: .85rem; }
     .honor-media { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); }
     .honor-location { margin-left: -1rem; }
-    .honor-location span { margin-top: 3.75rem; text-align: right; }
+    .honor-medals { left: .35rem; }
+    .honor-location-label { margin-top: 3.75rem; text-align: right; }
 }
 @media (max-width: 450px) {
     .honor-entry { grid-template-columns: 1fr; }
     .honor-location { width: min(62%, 10.5rem); min-height: 0; margin: -.75rem 0 -.4rem auto; }
+    .honor-medals { left: -1.5rem; }
 }
 
 .portfolio-cards {
