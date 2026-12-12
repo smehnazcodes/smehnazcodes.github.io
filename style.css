@@ -333,6 +333,7 @@
 #honors .bibliography .title { margin: 0; font-size: 1rem; }
 .honor-visual { text-align: center; font-size: 2rem; line-height: 1; }
 .honor-visual img { max-height: 4.5rem; width: auto; object-fit: contain; }
+.honor-video { display: block; height: auto; }
 #honors .links .btn { max-width: 100%; white-space: normal; }
 
 .press-group {

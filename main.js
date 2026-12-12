@@ -85,13 +85,18 @@ const projectObserver = new ResizeObserver(packProjects);
 projectCards.forEach(card => projectObserver.observe(card));
 window.addEventListener("resize", packProjects);
 
-// Play the day-in-my-life video while it is on screen; browsers only allow muted autoplay.
-const dayVideo = document.querySelector("#day-in-my-life video");
-if (dayVideo) dayVideo.defaultPlaybackRate = dayVideo.playbackRate = 1.5;
-if (dayVideo && "IntersectionObserver" in window) {
-    new IntersectionObserver(([entry]) => {
-        if (entry.isIntersecting) dayVideo.play().catch(() => {});
-        else dayVideo.pause();
-    }, { threshold: 0.5 }).observe(dayVideo);
+// Start muted videos on screen and pause them when they leave the viewport.
+const autoplayVideos = document.querySelectorAll("video[data-autoplay-in-view]");
+autoplayVideos.forEach(video => {
+    video.defaultPlaybackRate = video.playbackRate = 1.5;
+});
+if ("IntersectionObserver" in window) {
+    const videoObserver = new IntersectionObserver(entries => {
+        for (const { target: video, isIntersecting } of entries) {
+            if (isIntersecting) video.play().catch(() => {});
+            else video.pause();
+        }
+    }, { threshold: 0.5 });
+    autoplayVideos.forEach(video => videoObserver.observe(video));
 }
 
