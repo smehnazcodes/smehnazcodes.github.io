@@ -18,13 +18,10 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="vendor/al-folio/main.css?v=10">
-    <link rel="stylesheet" href="style.css?v=10">
-    <script src="main.js?v=10" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" defer></script>
-    <script src="globe.js?v=11" defer></script>
+    <link rel="stylesheet" href="vendor/al-folio/main.css?v=15">
+    <link rel="stylesheet" href="style.css?v=15">
+    <script src="main.js?v=15" defer></script>
+    <script src="globe.js?v=15" defer></script>
 </head>
 <body class="fixed-top-nav sticky-bottom-footer">
     <nav class="navbar navbar-light navbar-expand-sm fixed-top" aria-label="Main navigation">
@@ -57,9 +54,8 @@
             <figure class="profile float-right globe-flip">
                 <div class="flip-inner">
                     <img class="flip-front img-fluid z-depth-1 rounded-circle" src="hero-img.jpeg" alt="Samia Mehnaz">
-                    <canvas class="flip-back rounded-circle z-depth-1" aria-hidden="true"></canvas>
+                    <div class="flip-back" aria-hidden="true"></div>
                 </div>
-                <figcaption class="globe-caption" aria-live="polite"></figcaption>
             </figure>
             <h1>Samia <strong class="font-weight-bold">Mehnaz</strong></h1>
             <p class="desc profile-subtitle">Electrical Engineering Sophomore @ <b class="profile-subtitle__accent">Texas Tech University</b></p>
@@ -131,10 +127,31 @@
   <path d="M1 0 Q10 0 10 10 V40 Q10 50 19 50 Q10 50 10 60 V90 Q10 100 1 100" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/>
 </svg>
                     <div class="timeline-content">
-                        <p class="timeline-date"><time datetime="2024-10">Oct 2024</time> – Present</p>
+                        <p class="timeline-date"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-12">Dec 2026</time></p>
                         <h3>Undergraduate Research Assistant</h3>
                         <h4>ECE Department, Texas Tech University <span class="location">Advisor: Dr. Zhou Lyu</span></h4>
                         <p class="timeline-detail">Application-based advanced materials research</p>
+                    </div>
+                </li>
+                <li class="role-span right timeline-milestone">
+                    <div class="timeline-content">
+                        <p class="timeline-date"><time datetime="2025-08">Aug 2025</time></p>
+                        <h3><span aria-hidden="true">🎓</span> Started B.S. in Electrical Engineering</h3>
+                        <h4>Texas Tech University, Honors College <span class="location">Lubbock, Texas</span></h4>
+                    </div>
+                </li>
+                <li class="role-span left timeline-milestone">
+                    <div class="timeline-content">
+                        <p class="timeline-date"><time datetime="2024-01">Jan 2024</time></p>
+                        <h3><span aria-hidden="true">🥈</span> Silver Medal</h3>
+                        <h4>25th International Robot Olympiad (IRO) <span class="location">Athens, Greece</span></h4>
+                    </div>
+                </li>
+                <li class="role-span right timeline-milestone">
+                    <div class="timeline-content">
+                        <p class="timeline-date"><time datetime="2023-01">Jan 2023</time></p>
+                        <h3><span aria-hidden="true">🥇</span> Gold Medal</h3>
+                        <h4>24th International Robot Olympiad (IRO) <span class="location">Phuket, Thailand</span></h4>
                     </div>
                 </li>
                 </ol>
