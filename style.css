@@ -2,7 +2,7 @@
 [id] { scroll-margin-top: 5rem; }
 #about { display: flow-root; }
 .about-detail-card { background: color-mix(in srgb, var(--global-card-bg-color) 72%, transparent); }
-#about .research-emphasis { font-weight: 400; }
+#about .research-emphasis { font-weight: 700; }
 .profile img { aspect-ratio: 1; object-fit: cover; object-position: 50% 22%; }
 #experience, #publications, #honors, #projects, #contact { margin-top: 2rem; }
 .project-card { margin-bottom: 1.25rem; }
