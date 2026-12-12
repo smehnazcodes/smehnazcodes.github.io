@@ -18,10 +18,10 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="vendor/al-folio/main.css?v=21">
-    <link rel="stylesheet" href="style.css?v=21">
-    <script src="main.js?v=21" defer></script>
-    <script src="globe.js?v=21" defer></script>
+    <link rel="stylesheet" href="vendor/al-folio/main.css?v=22">
+    <link rel="stylesheet" href="style.css?v=22">
+    <script src="main.js?v=22" defer></script>
+    <script src="globe.js?v=22" defer></script>
 </head>
 <body class="fixed-top-nav sticky-bottom-footer">
     <nav class="navbar navbar-light navbar-expand-sm fixed-top" aria-label="Main navigation">
@@ -38,7 +38,7 @@
             <div class="collapse navbar-collapse text-right" id="navigation">
                 <ul class="navbar-nav ml-auto flex-nowrap">
                     <li class="nav-item active"><a class="nav-link" href="#about" aria-current="location">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
                     <li class="nav-item"><a class="nav-link" href="#honors">Honors</a></li>
                     <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
@@ -62,9 +62,10 @@
             <p>I am a sophomore undergraduate student in Electrical Engineering at Texas Tech University with hands-on research experience in <strong class="research-emphasis">application-based advanced materials</strong> and <strong class="research-emphasis">machine learning</strong>. I am an International Robot Olympiad Gold &amp; Silver Medalist with a passion for <strong class="research-emphasis">autonomous systems</strong> and <strong class="research-emphasis">AI applications</strong>.</p>
             <p>Outside of academics and engineering, I enjoy photography, public speaking, reading, watching podcasts, listening to music, traveling, and actively exploring new outdoor activities.</p>
         </header>
-        <section id="publications" class="publications">
-            <div class="d-flex flex-wrap align-items-baseline justify-content-between mb-3">
-                <h2 class="mb-0">Publications <span class="total-citations"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 18 total citations</span></h2>
+        <section id="research" class="publications">
+            <h2 class="research-title">Research</h2>
+            <div id="publications" class="d-flex flex-wrap align-items-baseline justify-content-between mb-3">
+                <h3 class="research-subtitle mb-0">Publications <span class="total-citations"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 18 total citations</span></h3>
                 <a href="https://scholar.google.com/citations?user=pHT_p_gAAAAJ&amp;hl=en" target="_blank" rel="noopener">See my Google Scholar profile &rarr;</a>
             </div>
             <h2 class="bibliography">2025</h2>
@@ -84,6 +85,40 @@
                     </div>
                 </li>
             </ol>
+
+            <h3 id="research-experience" class="research-subtitle">Research Experience</h3>
+            <div class="research-entries">
+                <article class="research-entry">
+                    <img class="research-logo" src="assets/experience/ttu.png" alt="Texas Tech University">
+                    <div>
+                        <div class="research-entry__head">
+                            <h4>Honors College Undergraduate Research Scholar</h4>
+                            <span class="research-entry__date">Aug 2026 &ndash; Present</span>
+                        </div>
+                        <p class="research-entry__lab"><a href="https://www.depts.ttu.edu/me/faculty/zeeshan_ahmad/index.php" target="_blank" rel="noopener">Dr. Zeeshan Ahmad Lab</a> &middot; Department of Mechanical Engineering, Texas Tech University</p>
+                        <ul>
+                            <li>Apply DFT-derived machine-learning interatomic potentials to predict 2D material behavior for device applications.</li>
+                            <li>Run computational simulations, data processing and scientific visualization in Python.</li>
+                            <li>Collaborate with faculty and lab members to interpret data and validate models; present progress in group meetings.</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="research-entry">
+                    <img class="research-logo" src="assets/experience/ttu.png" alt="Texas Tech University">
+                    <div>
+                        <div class="research-entry__head">
+                            <h4>Undergraduate Researcher</h4>
+                            <span class="research-entry__date">Jan 2026 &ndash; Dec 2026</span>
+                        </div>
+                        <p class="research-entry__lab"><a href="https://www.depts.ttu.edu/ece/faculty/lyu_zhou/index.php" target="_blank" rel="noopener">Dr. Lyu Zhou Lab</a> &middot; Department of Electrical &amp; Computer Engineering, Texas Tech University</p>
+                        <ul>
+                            <li>Design, fabricate and test thermochromic polymer films for smart windows through iterative trial and error.</li>
+                            <li>Measure temperature-dependent optical transmittance and run DSC thermal analysis; analyze and visualize data.</li>
+                            <li>Collaborate with graduate researchers and faculty on experiments and troubleshooting; present in weekly meetings.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <!-- Honors Section -->
@@ -115,7 +150,7 @@
                         <p class="timeline-date"><time datetime="2026-08">Aug 2026</time> – Present</p>
                         <img class="employer-logo" src="assets/experience/ttu.png" alt="Texas Tech University">
                         <h3>Honors College Undergraduate Research Scholar</h3>
-                        <h4>Dr. Zeeshan Ahmad Lab, Mechanical Engineering, Texas Tech University</h4>
+                        <h4><a href="https://www.depts.ttu.edu/me/faculty/zeeshan_ahmad/index.php" target="_blank" rel="noopener">Dr. Zeeshan Ahmad Lab</a>, Mechanical Engineering, Texas Tech University</h4>
                         <p class="timeline-detail">DFT-derived machine-learning interatomic potentials to predict 2D material behavior for device applications; simulations and visualization in Python.</p>
                     </div>
                 </li>
@@ -127,7 +162,7 @@
                         <p class="timeline-date"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-12">Dec 2026</time></p>
                         <img class="employer-logo" src="assets/experience/ttu.png" alt="Texas Tech University">
                         <h3>Undergraduate Researcher</h3>
-                        <h4>Dr. Lyu Zhou Lab, Electrical &amp; Computer Engineering, Texas Tech University</h4>
+                        <h4><a href="https://www.depts.ttu.edu/ece/faculty/lyu_zhou/index.php" target="_blank" rel="noopener">Dr. Lyu Zhou Lab</a>, Electrical &amp; Computer Engineering, Texas Tech University</h4>
                         <p class="timeline-detail">Design, fabricate and test thermochromic polymer films for smart windows; temperature-dependent optical transmittance and DSC thermal analysis.</p>
                     </div>
                 </li>
