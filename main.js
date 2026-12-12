@@ -88,7 +88,8 @@ window.addEventListener("resize", packProjects);
 // Start muted videos on screen and pause them when they leave the viewport.
 const autoplayVideos = document.querySelectorAll("video[data-autoplay-in-view]");
 autoplayVideos.forEach(video => {
-    video.defaultPlaybackRate = video.playbackRate = 1.5;
+    const rate = Number(video.dataset.autoplayInView);
+    video.defaultPlaybackRate = video.playbackRate = rate;
 });
 if ("IntersectionObserver" in window) {
     const videoObserver = new IntersectionObserver(entries => {
