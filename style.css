@@ -4,7 +4,7 @@
 .about-detail-card { background: color-mix(in srgb, var(--global-card-bg-color) 72%, transparent); }
 #about .research-emphasis { font-weight: 700; }
 .profile img { aspect-ratio: 1; object-fit: cover; object-position: 50% 22%; }
-#experience, #research, #honors, #involvement, #projects, #day-in-my-life, #contact { margin-top: 2rem; }
+#research, #honors, #press, #involvement, #projects, #day-in-my-life, #contact { margin-top: 2rem; }
 .day-video { max-width: 720px; margin: 0 auto; }
 .project-card { margin-bottom: 1.25rem; }
 .timeline-content h3, .project-card h3 { font-size: 1.25rem; }
@@ -361,6 +361,22 @@
 .honor-card h3 { margin: .6rem 0 .2rem; font-size: 1.15rem; font-weight: 500; }
 .honor-card__event { margin: 0 0 .35rem; }
 .honor-card__meta { margin: 0; font-size: .85rem; color: var(--global-text-color-light); }
+
+.press-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.press-group {
+    padding: 1rem 1.2rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: .5rem;
+    background: var(--global-card-bg-color);
+}
+.press-group h3 { margin: 0 0 .75rem; font-size: 1.15rem; font-weight: 500; }
+.press-group ul { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+.press-group li + li { padding-top: .75rem; border-top: 1px solid var(--global-divider-color); }
+.press-group a { font-weight: 500; text-decoration: underline; text-underline-offset: .15em; }
+.press-group p { margin: .2rem 0 0; font-size: .9rem; }
+.press-group a + p { color: var(--global-text-color-light); }
+@media (max-width: 767px) { .press-grid { grid-template-columns: 1fr; } }
+
 .research-entry:has(.research-figure) { grid-template-columns: minmax(0, 5fr) 3rem minmax(0, 7fr); align-items: center; }
 .research-figure img { display: block; width: 100%; }
 @media (max-width: 900px) {
