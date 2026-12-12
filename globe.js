@@ -15,7 +15,9 @@
     ];
     const PHOTO_MS = 1000, PHOTO_REPEAT_MS = 4000, FLIP_MS = 800;
     const TRAVEL_MS = 2000, HOLD_MS = 2200, END_HOLD_MS = 3000;
-    const ALTITUDE = 1.6;
+    // The canvas is larger than the photo so the atmosphere glow fades out instead of being clipped;
+    // the camera sits further back so the globe itself still matches the photo size.
+    const CANVAS_SCALE = 1.4, ALTITUDE = 2.25;
 
     const wait = ms => new Promise(r => setTimeout(r, ms));
     function loadScript(src) {
@@ -46,7 +48,9 @@
     }
 
     function start() {
-        const size = figure.querySelector(".flip-front").clientWidth;
+        const photo = figure.querySelector(".flip-front").clientWidth;
+        const size = Math.round(photo * CANVAS_SCALE);
+        const pad = (size - photo) / 2;
         const globe = Globe({ animateIn: false })(host)
             .width(size).height(size)
             .backgroundColor("rgba(0,0,0,0)")
@@ -63,13 +67,16 @@
             .pointColor(() => "#ffffff").pointAltitude(0.01).pointRadius(0.9);
         const controls = globe.controls();
         controls.enableZoom = controls.enableRotate = controls.enablePan = false;
+        const stage = host.firstElementChild;
+        stage.classList.add("globe-stage");
+        stage.style.left = stage.style.top = `${-pad}px`;
         host.append(tag);
 
         // Keep the label pinned to its place while the camera moves.
         (function follow() {
             if (tagStop) {
                 const { x, y } = globe.getScreenCoords(tagStop.lat, tagStop.lng, 0.01);
-                tag.style.transform = `translate(${x}px, ${y}px) translate(-50%, calc(-100% - 10px))`;
+                tag.style.transform = `translate(${x - pad}px, ${y - pad}px) translate(-50%, calc(-100% - 10px))`;
             }
             requestAnimationFrame(follow);
         })();

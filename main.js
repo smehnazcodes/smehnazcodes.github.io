@@ -7,7 +7,7 @@ try {
 }
 
 function renderTheme() {
-    const dark = savedTheme === "dark";
+    const dark = savedTheme !== "light";
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     toggle.setAttribute("aria-pressed", String(dark));
 }

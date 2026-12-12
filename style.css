@@ -305,3 +305,4 @@
 .globe-label strong { color: #fff !important; }
 .globe-label__icon { font-size: 1.3rem; }
 @media (max-width: 575px) { .globe-label { font-size: .6rem; } .globe-label__icon { font-size: 1rem; } }
+.globe-flip .flip-back .globe-stage { position: absolute; }
