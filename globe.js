@@ -13,7 +13,7 @@
         { lat: 37.98, lng: 23.73, icon: "🥈", title: "Silver Medal", detail: "Int'l Robot Olympiad 2023 · Athens" },
         { lat: 33.58, lng: -101.85, icon: "🎓", title: "Texas Tech University", detail: "EE &amp; research · Lubbock" },
     ];
-    const PHOTO_MS = 1000, PHOTO_REPEAT_MS = 2500, FLIP_MS = 600;
+    const PHOTO_MS = 500, PHOTO_REPEAT_MS = 2500, FLIP_MS = 600;
     const TRAVEL_MS = 1200, HOLD_MS = 1400, END_HOLD_MS = 1800;
     // The canvas is larger than the photo so the atmosphere glow fades out instead of being clipped;
     // the camera sits further back so the globe itself still matches the photo size.
