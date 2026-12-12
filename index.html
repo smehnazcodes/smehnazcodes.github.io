@@ -19,7 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="vendor/al-folio/main.css?v=31">
-    <link rel="stylesheet" href="style.css?v=34">
+    <link rel="stylesheet" href="style.css?v=36">
     <script src="main.js?v=35" defer></script>
     <script src="globe.js?v=31" defer></script>
 </head>
@@ -124,58 +124,102 @@
             </div>
         </section>
 
-        <!-- Honors Section -->
-        <section id="honors" class="publications">
-            <h2>Honors &amp; Achievements</h2>
-            <ol class="bibliography">
-                <li class="row align-items-center">
-                    <div class="col-12 col-sm-5 mb-2">
-                        <video class="honor-video w-100 rounded z-depth-1" data-autoplay-in-view="1.5" controls muted playsinline preload="none" width="640" height="368" poster="assets/honors/athensvideo-poster.webp" src="assets/honors/athensvideo.mp4" aria-label="Assistive robotics demonstration"></video>
+        <section id="honors" aria-labelledby="honors-heading">
+            <h2 id="honors-heading">Honors &amp; Achievements</h2>
+            <ol class="honor-entries" role="list">
+                <li class="honor-entry">
+                    <div class="honor-media">
+                        <picture>
+                            <source media="(prefers-reduced-motion: reduce)" srcset="assets/honors/phuket-team.webp">
+                            <img class="honor-photo" src="assets/honors/phuket.gif" alt="Bangladesh's team at the Phuket Olympiad and a portrait of Samia Mehnaz" width="480" height="300" loading="lazy">
+                        </picture>
+                        <video class="honor-video" data-autoplay-in-view="1.5" controls muted playsinline preload="none" width="640" height="368" poster="assets/honors/athensvideo-poster.webp" src="assets/honors/athensvideo.mp4" aria-label="Assistive robotics demonstration"></video>
                     </div>
-                    <div class="col-12 col-sm-6">
-                        <h3 class="title">Gold Medal</h3>
-                        <div>24th International Robot Olympiad (IRO)</div>
-                        <div class="periodical"><em>Phuket, Thailand &middot; 2022</em></div>
-                        <div class="links"><a class="btn btn-sm z-depth-0" href="https://www.prothomalo.com/bangladesh/1qauyyrbwn" hreflang="bn">Prothom Alo interview (Bangla)</a></div>
+                    <div class="honor-detail">
+                        <h3>Gold Medal</h3>
+                        <p class="honor-event">24th International Robot Olympiad (IRO)</p>
+                        <p class="honor-year">2022</p>
+                        <p class="honor-coverage-label">Featured in National Daily:</p>
+                        <a class="honor-news" href="https://www.prothomalo.com/bangladesh/1qauyyrbwn" hreflang="bn">
+                            <img src="assets/honors/phuket-press.webp" alt="" width="820" height="431" loading="lazy">
+                            <span class="honor-news-copy">
+                                <span class="honor-news-source">Prothom Alo &middot; <time datetime="2023-01-22">Jan 22, 2023</time></span>
+                                <strong lang="bn">বাংলাদেশের শিক্ষার্থীরা পাঠ্যসূচির চাপে ভিন্ন কিছু ভাবতে পারে না</strong>
+                            </span>
+                        </a>
                     </div>
-                </li>
-                <li class="row align-items-center">
-                    <div class="col-3 col-sm-5 honor-visual">
-                        <img class="img-fluid rounded z-depth-1" src="assets/experience/iro.png" alt="" width="320" height="178" loading="lazy">
-                    </div>
-                    <div class="col-9 col-sm-6">
-                        <h3 class="title">Silver Medal</h3>
-                        <div>25th International Robot Olympiad (IRO)</div>
-                        <div class="periodical"><em>Athens, Greece &middot; 2023</em></div>
-                        <div class="links"><a class="btn btn-sm z-depth-0" href="https://thefinancialexpress.com.bd/youth-and-entrepreneurship/the-road-to-iro">The Financial Express feature</a></div>
-                    </div>
-                </li>
-                <li class="row align-items-center">
-                    <div class="col-3 col-sm-5 honor-visual" aria-hidden="true">&#129353;</div>
-                    <div class="col-9 col-sm-6">
-                        <h3 class="title">Silver &amp; Bronze Medals</h3>
-                        <div>Bangladesh Robot Olympiad (BdRO)</div>
-                        <div class="periodical"><em>Bangladesh &middot; 2022 &amp; 2023</em></div>
+                    <div class="honor-location">
+                        <img src="assets/honors/map-phuket.webp" alt="" width="780" height="700" loading="lazy">
+                        <span>Phuket, Thailand</span>
                     </div>
                 </li>
-                <li class="row align-items-center">
-                    <div class="col-3 col-sm-5 honor-visual">
-                        <img class="img-fluid" src="assets/experience/ttu.png" alt="" width="137" height="160" loading="lazy">
+                <li class="honor-entry">
+                    <div class="honor-media">
+                        <picture>
+                            <source media="(prefers-reduced-motion: reduce)" srcset="assets/honors/athens-team.webp">
+                            <img class="honor-photo" src="assets/honors/athens.gif" alt="Team Aficionados and the Bangladesh delegation at the Athens Olympiad" width="480" height="300" loading="lazy">
+                        </picture>
                     </div>
-                    <div class="col-9 col-sm-6">
-                        <h3 class="title">President&rsquo;s List (2&times;)</h3>
-                        <div>Texas Tech University</div>
-                        <div class="periodical"><em>2025&ndash;26</em></div>
-                        <p class="mb-0">CGPA 4.00 / 4.00</p>
+                    <div class="honor-detail">
+                        <h3>Silver Medal</h3>
+                        <p class="honor-event">25th International Robot Olympiad (IRO)</p>
+                        <p class="honor-year">2023</p>
+                        <p class="honor-coverage-label">Featured in National Daily:</p>
+                        <a class="honor-news" href="https://thefinancialexpress.com.bd/youth-and-entrepreneurship/the-road-to-iro">
+                            <img src="assets/honors/athens-press.webp" alt="" width="820" height="547" loading="lazy">
+                            <span class="honor-news-copy">
+                                <span class="honor-news-source">The Financial Express &middot; <time datetime="2024-02-18">Feb 18, 2024</time></span>
+                                <strong>The road to IRO</strong>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="honor-location">
+                        <img src="assets/honors/map-athens.webp" alt="" width="780" height="700" loading="lazy">
+                        <span>Athens, Greece</span>
                     </div>
                 </li>
-                <li class="row align-items-center">
-                    <div class="col-3 col-sm-5 honor-visual" aria-hidden="true">&#128167;</div>
-                    <div class="col-9 col-sm-6">
-                        <h3 class="title">Top 10 Finalist Team</h3>
-                        <div>Stockholm Junior Water Prize Bangladesh</div>
-                        <div class="periodical"><em>2021</em></div>
-                        <p class="mb-0">Recognized among 170+ national teams</p>
+                <li class="honor-entry">
+                    <div class="honor-media">
+                        <img class="honor-photo" src="assets/honors/bdro.webp" alt="Participants at the 2023 Bangladesh Robot Olympiad awards" width="640" height="400" loading="lazy">
+                    </div>
+                    <div class="honor-detail">
+                        <h3>Silver &amp; Bronze Medals</h3>
+                        <p class="honor-event">Bangladesh Robot Olympiad (BdRO)</p>
+                        <p class="honor-year">2022 &amp; 2023</p>
+                    </div>
+                    <div class="honor-location">
+                        <img src="assets/honors/map-dhaka.webp" alt="" width="780" height="700" loading="lazy">
+                        <span>Dhaka, Bangladesh</span>
+                    </div>
+                </li>
+                <li class="honor-entry">
+                    <div class="honor-media">
+                        <img class="honor-photo" src="assets/honors/texas-tech.webp" alt="Entrance to the Texas Tech University campus" width="820" height="513" loading="lazy">
+                    </div>
+                    <div class="honor-detail">
+                        <h3>President&rsquo;s List (2&times;)</h3>
+                        <p class="honor-event">Texas Tech University</p>
+                        <p class="honor-year">2025&ndash;26</p>
+                        <p class="honor-result">CGPA 4.00 / 4.00</p>
+                    </div>
+                    <div class="honor-location">
+                        <img src="assets/honors/map-lubbock.webp" alt="" width="780" height="700" loading="lazy">
+                        <span>Lubbock, Texas</span>
+                    </div>
+                </li>
+                <li class="honor-entry">
+                    <div class="honor-media">
+                        <img class="honor-photo honor-photo--catalogue" src="assets/honors/water-prize.webp" alt="Cover of the 2021 Stockholm Junior Water Prize finalists catalogue" width="640" height="453" loading="lazy">
+                    </div>
+                    <div class="honor-detail">
+                        <h3>Top 10 Finalist Team</h3>
+                        <p class="honor-event">Stockholm Junior Water Prize Bangladesh</p>
+                        <p class="honor-year">2021</p>
+                        <p class="honor-result">Recognized among 170+ national teams</p>
+                    </div>
+                    <div class="honor-location">
+                        <img src="assets/honors/map-dhaka.webp" alt="" width="780" height="700" loading="lazy">
+                        <span>Dhaka, Bangladesh</span>
                     </div>
                 </li>
             </ol>
