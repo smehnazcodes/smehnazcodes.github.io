@@ -64,49 +64,6 @@ window.addEventListener("scroll", updateProgress, { passive: true });
 window.addEventListener("resize", updateProgress);
 updateProgress();
 
-const timeline = document.querySelector(".month-timeline");
-const roles = [...timeline.querySelectorAll(".role-span")];
-function monthIndex(date) {
-    const [year, month] = date.split("-").map(Number);
-    return year * 12 + month - 1;
-}
-const today = new Date();
-const currentMonth = today.getFullYear() * 12 + today.getMonth();
-const ranges = roles.map(role => {
-    const [start, end] = role.querySelectorAll("time");
-    const startMonth = monthIndex(start.dateTime);
-    if (role.classList.contains("timeline-milestone")) return { start: startMonth, end: startMonth };
-    return { start: startMonth, end: end ? monthIndex(end.dateTime) : currentMonth };
-});
-const newest = Math.max(currentMonth, ...ranges.map(range => range.end));
-const oldest = Math.min(...ranges.map(range => range.start));
-timeline.style.setProperty("--months", newest - oldest);
-const OPEN_END_MONTHS = 2;
-timeline.style.setProperty("--open-end", OPEN_END_MONTHS);
-const endpoints = new Set(ranges.flatMap(({ start, end }) => [start, end]));
-for (let month = newest; month >= oldest; month--) {
-    const date = new Date(Math.floor(month / 12), month % 12, 1);
-    const tick = document.createElement("div");
-    tick.className = "month-tick";
-    const label = date.toLocaleDateString("en-US", { month: "short", year: "numeric" });
-    tick.title = label;
-    // The newest months fade out as dots instead of claiming an exact "Present".
-    if (newest - month < OPEN_END_MONTHS) tick.classList.add("open-end");
-    if (endpoints.has(month) || month % 3 === 0) {
-        const text = document.createElement("span");
-        text.textContent = month === currentMonth ? "Present" : label;
-        tick.append(text);
-    }
-    timeline.querySelector(".month-axis").append(tick);
-}
-roles.forEach((role, index) => {
-    const { start, end } = ranges[index];
-    role.style.setProperty("--offset", newest - end);
-    role.style.setProperty("--duration", end - start);
-    if (!role.classList.contains("timeline-milestone") && role.querySelectorAll("time").length < 2) role.classList.add("ongoing");
-});
-timeline.classList.add("scaled");
-
 const projectGrid = document.querySelector(".project-cards");
 const projectCards = [...projectGrid.children];
 function packProjects() {
