@@ -138,23 +138,3 @@ if (dayVideo && "IntersectionObserver" in window) {
     }, { threshold: 0.5 }).observe(dayVideo);
 }
 
-// Honors & Achievements tabs.
-const honorTabs = [...document.querySelectorAll(".honor-tab")];
-function selectHonorTab(tab) {
-    for (const t of honorTabs) {
-        const on = t === tab;
-        t.setAttribute("aria-selected", String(on));
-        t.tabIndex = on ? 0 : -1;
-        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-    }
-}
-honorTabs.forEach((tab, i) => {
-    tab.addEventListener("click", () => selectHonorTab(tab));
-    tab.addEventListener("keydown", event => {
-        const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-        if (!step) return;
-        const next = honorTabs[(i + step + honorTabs.length) % honorTabs.length];
-        selectHonorTab(next);
-        next.focus();
-    });
-});

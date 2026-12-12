@@ -329,43 +329,10 @@
 .research-entry ul { margin: 0; padding-left: 1.1rem; }
 .research-entry li { margin-bottom: .2rem; }
 
-/* Honors & Achievements tabs */
-.honor-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 1.25rem; border-bottom: 1px solid var(--global-divider-color); }
-.honor-tab {
-    position: relative;
-    padding: .55rem 1rem;
-    border: 0;
-    background: none;
-    color: var(--global-text-color-light);
-    font: inherit;
-    font-weight: 500;
-    cursor: pointer;
-}
-.honor-tab:hover { color: var(--global-text-color); }
-.honor-tab[aria-selected="true"] { color: var(--global-theme-color); }
-.honor-tab[aria-selected="true"]::after {
-    content: "";
-    position: absolute;
-    left: 0; right: 0; bottom: -1px;
-    height: 3px;
-    border-radius: 3px 3px 0 0;
-    background: var(--global-theme-color);
-}
-.honor-tab__count {
-    display: inline-block;
-    min-width: 1.4rem;
-    margin-left: .25rem;
-    padding: 0 .4rem;
-    border-radius: 1rem;
-    background: var(--global-divider-color);
-    color: var(--global-text-color);
-    font-size: .75rem;
-}
-.honor-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
-.honor-panel:not([hidden]) .honor-card { animation: honor-in .35s ease-out both; }
-.honor-panel .honor-card:nth-child(2) { animation-delay: .06s; }
-.honor-panel .honor-card:nth-child(3) { animation-delay: .12s; }
-@keyframes honor-in { from { opacity: 0; transform: translateY(8px); } }
+/* Honors & Achievements cards */
+.honor-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+@media (max-width: 900px) { .honor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575px) { .honor-grid { grid-template-columns: 1fr; } }
 .honor-card {
     --honor-color: var(--global-theme-color);
     position: relative;
