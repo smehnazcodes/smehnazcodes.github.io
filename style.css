@@ -435,6 +435,12 @@
 a.portfolio-card { color: var(--global-text-color); text-decoration: none; }
 a.portfolio-card:hover, a.portfolio-card:focus-visible { color: var(--global-theme-color); border-color: currentColor; }
 a.portfolio-card:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.writing-card { gap: 0; padding: 0; overflow: hidden; }
+.writing-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.writing-card-body { display: grid; gap: .5rem; padding: 1rem 1.15rem 1.2rem; }
+.writing-card .writing-card-meta { color: var(--global-text-color-light); font-size: .8rem; }
+.writing-card h3 { font-family: Georgia, serif; font-size: 1.25rem; }
+.writing-card-description { color: var(--global-text-color-light); font-size: .92rem; line-height: 1.45; }
 
 .research-entry:has(.research-figure) { grid-template-columns: minmax(0, 5fr) 3rem minmax(0, 7fr); align-items: center; }
 .research-figure img { display: block; width: 100%; }
