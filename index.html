@@ -19,7 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="vendor/al-folio/main.css?v=31">
-    <link rel="stylesheet" href="style.css?v=32">
+    <link rel="stylesheet" href="style.css?v=33">
     <script src="main.js?v=31" defer></script>
     <script src="globe.js?v=31" defer></script>
 </head>
@@ -40,7 +40,7 @@
                     <li class="nav-item active"><a class="nav-link" href="#about" aria-current="location">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
                     <li class="nav-item"><a class="nav-link" href="#honors">Honors</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#press">Press</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#press">Writing</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#day-in-my-life">My Day</a></li>
                     <li><button type="button" id="light-toggle" aria-label="Dark mode" aria-pressed="false" hidden><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button></li>
@@ -125,83 +125,78 @@
         </section>
 
         <!-- Honors Section -->
-        <section id="honors">
+        <section id="honors" class="publications">
             <h2>Honors &amp; Achievements</h2>
-            <div class="honor-grid">
-                    <article class="honor-card honor-card--gold">
-                        <span class="honor-card__icon" aria-hidden="true">&#129351;</span>
-                        <span class="honor-card__year">2022</span>
-                        <h3>Gold Medal</h3>
-                        <p class="honor-card__event">24th International Robot Olympiad (IRO)</p>
-                        <p class="honor-card__meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phuket, Thailand</p>
-                    </article>
-                    <article class="honor-card honor-card--silver">
-                        <span class="honor-card__icon" aria-hidden="true">&#129352;</span>
-                        <span class="honor-card__year">2023</span>
-                        <h3>Silver Medal</h3>
-                        <p class="honor-card__event">25th International Robot Olympiad (IRO)</p>
-                        <p class="honor-card__meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Athens, Greece</p>
-                    </article>
-                    <article class="honor-card honor-card--bronze">
-                        <span class="honor-card__icon" aria-hidden="true">&#129353;</span>
-                        <span class="honor-card__year">2022 &amp; 2023</span>
-                        <h3>Silver &amp; Bronze Medals</h3>
-                        <p class="honor-card__event">Bangladesh Robot Olympiad (BdRO)</p>
-                        <p class="honor-card__meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bangladesh</p>
-                    </article>
-                    <article class="honor-card honor-card--accent">
-                        <span class="honor-card__icon" aria-hidden="true">&#127891;</span>
-                        <span class="honor-card__year">2025&ndash;26</span>
-                        <h3>President&rsquo;s List (2&times;)</h3>
-                        <p class="honor-card__event">Texas Tech University</p>
-                        <p class="honor-card__meta">CGPA 4.00 / 4.00</p>
-                    </article>
-                    <article class="honor-card honor-card--accent">
-                        <span class="honor-card__icon" aria-hidden="true">&#128167;</span>
-                        <span class="honor-card__year">2021</span>
-                        <h3>Top 10 Finalist Team</h3>
-                        <p class="honor-card__event">Stockholm Junior Water Prize Bangladesh</p>
-                        <p class="honor-card__meta">Recognized among 170+ national teams</p>
-                    </article>
-            </div>
+            <ol class="bibliography">
+                <li class="row align-items-center">
+                    <div class="col-3 col-sm-5 honor-visual">
+                        <img class="img-fluid rounded z-depth-1" src="assets/experience/iro.png" alt="" width="320" height="178" loading="lazy">
+                    </div>
+                    <div class="col-9 col-sm-6">
+                        <h3 class="title">Gold Medal</h3>
+                        <div>24th International Robot Olympiad (IRO)</div>
+                        <div class="periodical"><em>Phuket, Thailand &middot; 2022</em></div>
+                        <div class="links"><a class="btn btn-sm z-depth-0" href="https://www.prothomalo.com/bangladesh/1qauyyrbwn" hreflang="bn">Prothom Alo interview (Bangla)</a></div>
+                    </div>
+                </li>
+                <li class="row align-items-center">
+                    <div class="col-3 col-sm-5 honor-visual">
+                        <img class="img-fluid rounded z-depth-1" src="assets/experience/iro.png" alt="" width="320" height="178" loading="lazy">
+                    </div>
+                    <div class="col-9 col-sm-6">
+                        <h3 class="title">Silver Medal</h3>
+                        <div>25th International Robot Olympiad (IRO)</div>
+                        <div class="periodical"><em>Athens, Greece &middot; 2023</em></div>
+                        <div class="links"><a class="btn btn-sm z-depth-0" href="https://thefinancialexpress.com.bd/youth-and-entrepreneurship/the-road-to-iro">The Financial Express feature</a></div>
+                    </div>
+                </li>
+                <li class="row align-items-center">
+                    <div class="col-3 col-sm-5 honor-visual" aria-hidden="true">&#129353;</div>
+                    <div class="col-9 col-sm-6">
+                        <h3 class="title">Silver &amp; Bronze Medals</h3>
+                        <div>Bangladesh Robot Olympiad (BdRO)</div>
+                        <div class="periodical"><em>Bangladesh &middot; 2022 &amp; 2023</em></div>
+                    </div>
+                </li>
+                <li class="row align-items-center">
+                    <div class="col-3 col-sm-5 honor-visual">
+                        <img class="img-fluid" src="assets/experience/ttu.png" alt="" width="137" height="160" loading="lazy">
+                    </div>
+                    <div class="col-9 col-sm-6">
+                        <h3 class="title">President&rsquo;s List (2&times;)</h3>
+                        <div>Texas Tech University</div>
+                        <div class="periodical"><em>2025&ndash;26</em></div>
+                        <p class="mb-0">CGPA 4.00 / 4.00</p>
+                    </div>
+                </li>
+                <li class="row align-items-center">
+                    <div class="col-3 col-sm-5 honor-visual" aria-hidden="true">&#128167;</div>
+                    <div class="col-9 col-sm-6">
+                        <h3 class="title">Top 10 Finalist Team</h3>
+                        <div>Stockholm Junior Water Prize Bangladesh</div>
+                        <div class="periodical"><em>2021</em></div>
+                        <p class="mb-0">Recognized among 170+ national teams</p>
+                    </div>
+                </li>
+            </ol>
         </section>
 
         <section id="press" aria-labelledby="press-heading">
-            <h2 id="press-heading">Press &amp; Writing</h2>
-            <div class="press-grid">
-                <div class="press-group">
-                    <h3>Media Coverage</h3>
-                    <ul>
-                        <li>
-                            <a href="https://thefinancialexpress.com.bd/youth-and-entrepreneurship/the-road-to-iro">The road to IRO</a>
-                            <p>The Financial Express &middot; <time datetime="2024-02-18">Feb 18, 2024</time></p>
-                            <p>A feature on Team Aficionados and its path to the International Robot Olympiad in Athens.</p>
-                        </li>
-                        <li>
-                            <a href="https://www.prothomalo.com/bangladesh/1qauyyrbwn" lang="bn" hreflang="bn">বাংলাদেশের শিক্ষার্থীরা পাঠ্যসূচির চাপে ভিন্ন কিছু ভাবতে পারে না</a>
-                            <p>Prothom Alo &middot; <time datetime="2023-01-22">Jan 22, 2023</time> &middot; Bangla</p>
-                            <p>An interview with Samia after her team won gold at the International Robot Olympiad in Phuket.</p>
-                        </li>
-                    </ul>
-                </div>
-                <div class="press-group">
-                    <h3>Articles by Samia Mehnaz</h3>
-                    <ul>
-                        <li>
-                            <a href="https://thefinancialexpress.com.bd/sci-tech/how-does-ai-contribute-to-the-climate-challenge">How does AI contribute to the climate challenge?</a>
-                            <p>The Financial Express &middot; <time datetime="2024-04-06">Apr 6, 2024</time></p>
-                        </li>
-                        <li>
-                            <a href="https://thefinancialexpress.com.bd/sci-tech/how-brainwaves-control-robots">How brainwaves control robots</a>
-                            <p>The Financial Express &middot; <time datetime="2024-02-18">Feb 18, 2024</time></p>
-                        </li>
-                        <li>
-                            <a href="https://thefinancialexpress.com.bd/education/article/a-triumph-in-underwater-robotics-at-robosub-2023">A triumph in underwater robotics at Robosub 2023</a>
-                            <p>The Financial Express &middot; <time datetime="2023-11-09">Nov 9, 2023</time></p>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+            <h2 id="press-heading">Writing</h2>
+            <ul class="press-group">
+                <li>
+                    <a href="https://thefinancialexpress.com.bd/sci-tech/how-does-ai-contribute-to-the-climate-challenge">How does AI contribute to the climate challenge?</a>
+                    <p>The Financial Express &middot; <time datetime="2024-04-06">Apr 6, 2024</time></p>
+                </li>
+                <li>
+                    <a href="https://thefinancialexpress.com.bd/sci-tech/how-brainwaves-control-robots">How brainwaves control robots</a>
+                    <p>The Financial Express &middot; <time datetime="2024-02-18">Feb 18, 2024</time></p>
+                </li>
+                <li>
+                    <a href="https://thefinancialexpress.com.bd/education/article/a-triumph-in-underwater-robotics-at-robosub-2023">A triumph in underwater robotics at Robosub 2023</a>
+                    <p>The Financial Express &middot; <time datetime="2023-11-09">Nov 9, 2023</time></p>
+                </li>
+            </ul>
         </section>
 
         <!-- Involvement Section -->

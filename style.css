@@ -330,52 +330,25 @@
 .research-entry li { margin-bottom: .2rem; }
 
 /* Honors & Achievements cards */
-.honor-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
-@media (max-width: 900px) { .honor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 575px) { .honor-grid { grid-template-columns: 1fr; } }
-.honor-card {
-    --honor-color: var(--global-theme-color);
-    position: relative;
-    padding: 1.1rem 1.2rem 1rem;
-    border-radius: .6rem;
-    border-top: 4px solid var(--honor-color);
-    background: linear-gradient(160deg, color-mix(in srgb, var(--honor-color) 14%, var(--global-card-bg-color)), var(--global-card-bg-color) 60%);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
-    transition: transform .2s ease, box-shadow .2s ease;
-}
-.honor-card:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(0, 0, 0, .25); }
-.honor-card--gold { --honor-color: #e8b923; }
-.honor-card--silver { --honor-color: #b8c2cc; }
-.honor-card--bronze { --honor-color: #c9824a; }
-.honor-card__icon { font-size: 2rem; line-height: 1; }
-.honor-card__year {
-    position: absolute;
-    top: 1rem; right: 1rem;
-    padding: .1rem .55rem;
-    border-radius: 1rem;
-    background: color-mix(in srgb, var(--honor-color) 22%, transparent);
-    color: var(--global-text-color);
-    font-size: .78rem;
-    font-weight: 500;
-}
-.honor-card h3 { margin: .6rem 0 .2rem; font-size: 1.15rem; font-weight: 500; }
-.honor-card__event { margin: 0 0 .35rem; }
-.honor-card__meta { margin: 0; font-size: .85rem; color: var(--global-text-color-light); }
+#honors .bibliography .title { margin: 0; font-size: 1rem; }
+.honor-visual { text-align: center; font-size: 2rem; line-height: 1; }
+.honor-visual img { max-height: 4.5rem; width: auto; object-fit: contain; }
+#honors .links .btn { max-width: 100%; white-space: normal; }
 
-.press-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 .press-group {
+    display: grid;
+    gap: .75rem;
+    margin: 0;
     padding: 1rem 1.2rem;
+    list-style: none;
     border: 1px solid var(--global-divider-color);
     border-radius: .5rem;
     background: var(--global-card-bg-color);
 }
-.press-group h3 { margin: 0 0 .75rem; font-size: 1.15rem; font-weight: 500; }
-.press-group ul { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
 .press-group li + li { padding-top: .75rem; border-top: 1px solid var(--global-divider-color); }
 .press-group a { font-weight: 500; text-decoration: underline; text-underline-offset: .15em; }
 .press-group p { margin: .2rem 0 0; font-size: .9rem; }
 .press-group a + p { color: var(--global-text-color-light); }
-@media (max-width: 767px) { .press-grid { grid-template-columns: 1fr; } }
 
 .research-entry:has(.research-figure) { grid-template-columns: minmax(0, 5fr) 3rem minmax(0, 7fr); align-items: center; }
 .research-figure img { display: block; width: 100%; }
