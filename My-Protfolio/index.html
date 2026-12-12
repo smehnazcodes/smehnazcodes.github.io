@@ -25,7 +25,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../vendor/al-folio/main.css?v=31">
-    <link rel="stylesheet" href="../style.css?v=42">
+    <link rel="stylesheet" href="../style.css?v=43">
     <script src="../main.js?v=35" defer></script>
     <script src="../globe.js?v=31" defer></script>
 </head>
@@ -95,21 +95,6 @@
             <h3 id="research-experience" class="research-subtitle">Research Experience</h3>
             <div class="research-entries">
                 <article class="research-entry">
-                    <img class="research-logo" src="../assets/experience/ttu.png" alt="Texas Tech University">
-                    <div>
-                        <div class="research-entry__head">
-                            <h4>Honors College Undergraduate Research Scholar</h4>
-                            <span class="research-entry__date">Aug 2026 &ndash; Present</span>
-                        </div>
-                        <p class="research-entry__lab"><a href="https://www.depts.ttu.edu/me/faculty/zeeshan_ahmad/index.php" target="_blank" rel="noopener">Dr. Zeeshan Ahmad Lab</a> &middot; Department of Mechanical Engineering, Texas Tech University</p>
-                        <ul>
-                            <li>Apply DFT-derived machine-learning interatomic potentials to predict 2D material behavior for device applications.</li>
-                            <li>Run computational simulations, data processing and scientific visualization in Python.</li>
-                            <li>Collaborate with faculty and lab members to interpret data and validate models.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="research-entry">
                     <a class="research-figure" href="../assets/publications/zhou-lab-figures.gif" aria-label="Enlarge animated lab figures" target="_blank" rel="noopener">
                         <img class="img-fluid rounded z-depth-1" src="../assets/publications/zhou-lab-figures.gif" alt="Animated figures from the thermochromic film work: blade-coated films, 1, 2 and 3 mm molds at 20, 30 and 40 degrees Celsius, transmittance spectra, and spot-difference table" loading="lazy">
                     </a>
@@ -124,6 +109,21 @@
                             <li>Design, fabricate and test thermochromic polymer films for smart windows through iterative trial and error.</li>
                             <li>Measure temperature-dependent optical transmittance and run DSC thermal analysis; analyze and visualize data.</li>
                             <li>Collaborate with graduate researchers and faculty on experiments and troubleshooting.</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="research-entry">
+                    <img class="research-logo" src="../assets/experience/ttu.png" alt="Texas Tech University">
+                    <div>
+                        <div class="research-entry__head">
+                            <h4>Honors College Undergraduate Research Scholar</h4>
+                            <span class="research-entry__date">Aug 2026 &ndash; Present</span>
+                        </div>
+                        <p class="research-entry__lab"><a href="https://www.depts.ttu.edu/me/faculty/zeeshan_ahmad/index.php" target="_blank" rel="noopener">Dr. Zeeshan Ahmad Lab</a> &middot; Department of Mechanical Engineering, Texas Tech University</p>
+                        <ul>
+                            <li>Apply DFT-derived machine-learning interatomic potentials to predict 2D material behavior for device applications.</li>
+                            <li>Run computational simulations, data processing and scientific visualization in Python.</li>
+                            <li>Collaborate with faculty and lab members to interpret data and validate models.</li>
                         </ul>
                     </div>
                 </article>
@@ -220,6 +220,28 @@
             <h2>Projects</h2>
             <p>Browse more projects on <a href="https://github.com/smehnazcodes" target="_blank" rel="noopener">GitHub</a>.</p>
             <div class="project-cards">
+                <article class="card hoverable" id="adder-subtractor">
+                    <video class="card-img-top project-video-portrait" data-autoplay-in-view="1" controls muted playsinline preload="none" width="270" height="480" poster="../assets/projects/adder-subtractor.webp" src="../assets/projects/adder-subtractor.mp4" aria-label="4-bit adder/subtractor breadboard demonstration"></video>
+                    <div class="card-body">
+                        <h3 class="card-title">4-Bit Adder/Subtractor Circuit</h3>
+                        <span class="project-label">Nov 2026</span>
+                        <p class="card-text">A breadboard circuit that switches between 4-bit addition and two&rsquo;s-complement subtraction using one adder. Five measured tests matched the expected binary outputs and seven-segment display readings.</p>
+                        <p class="text-muted small mb-2">Digital Logic &middot; Multisim &middot; Breadboard Prototyping</p>
+                        <a href="https://github.com/smehnazcodes/logic-bench/tree/main/examples/multisim" target="_blank" rel="noopener">Multisim project files</a>
+                    </div>
+                </article>
+                <article class="card hoverable" id="logic-bench">
+                    <img class="card-img-top" src="../assets/projects/logic-bench.webp" alt="Logic Bench workbench displaying the adder/subtractor across two virtual breadboards" width="960" height="693" loading="lazy">
+                    <div class="card-body">
+                        <h3 class="card-title">Logic Bench</h3>
+                        <p class="card-text">A browser-based digital logic simulator and wiring diagram generator. It lets students test circuits on two virtual breadboards, trace signals, and look up chip pinouts before wiring the hardware.</p>
+                        <p class="text-muted small mb-2">JavaScript &middot; Circuit Simulation &middot; Digital Logic</p>
+                        <div class="project-actions">
+                            <a href="https://smehnazcodes.github.io/logic-bench/" target="_blank" rel="noopener">Open simulator</a>
+                            <a href="https://github.com/smehnazcodes/logic-bench" target="_blank" rel="noopener">GitHub</a>
+                        </div>
+                    </div>
+                </article>
                 <article class="card hoverable">
                     <video class="card-img-top" data-autoplay-in-view="1" controls muted playsinline preload="none" width="842" height="480" poster="../assets/projects/seven-segment-display.webp" src="../assets/projects/seven-segment-display.mp4?v=480" aria-label="7-Segment Display hardware demonstration"></video>
                     <div class="card-body">

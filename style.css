@@ -222,6 +222,7 @@
     vertical-align: top;
 }
 .project-cards .card-img-top { width: 100%; height: auto; }
+.project-cards .project-video-portrait { max-height: 16rem; background: #151515; object-fit: contain; }
 .project-cards.packed { grid-auto-rows: 1px; row-gap: 0; }
 .project-cards .card-title a { color: inherit; }
 .project-cards .card:hover .card-title a { color: var(--global-theme-color); }
