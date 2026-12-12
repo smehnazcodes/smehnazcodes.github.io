@@ -437,19 +437,19 @@ a.portfolio-card:hover, a.portfolio-card:focus-visible { color: var(--global-the
 a.portfolio-card:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .leadership-card {
     display: grid;
-    grid-template-columns: 2.75rem minmax(0, 1fr);
+    grid-template-columns: 4.5rem minmax(0, 1fr);
     gap: .85rem;
-    align-items: start;
+    align-items: center;
 }
-.leadership-icon {
-    display: grid;
-    place-items: center;
-    width: 2.75rem;
+.leadership-logo {
+    display: block;
+    width: 100%;
+    height: auto;
     aspect-ratio: 1;
+    padding: .4rem;
     border-radius: .45rem;
-    color: var(--global-theme-color);
-    background: color-mix(in srgb, var(--global-theme-color) 14%, transparent);
-    font-size: 1.15rem;
+    background: #fff;
+    object-fit: contain;
 }
 .writing-card {
     display: grid;
