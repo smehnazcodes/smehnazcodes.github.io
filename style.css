@@ -394,7 +394,7 @@
 .honor-card h3 { margin: .6rem 0 .2rem; font-size: 1.15rem; font-weight: 500; }
 .honor-card__event { margin: 0 0 .35rem; }
 .honor-card__meta { margin: 0; font-size: .85rem; color: var(--global-text-color-light); }
-.research-entry:has(.research-figure) { grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 22rem); align-items: center; }
+.research-entry:has(.research-figure) { grid-template-columns: minmax(0, 5fr) 3rem minmax(0, 7fr); align-items: center; }
 .research-figure img { display: block; width: 100%; }
 @media (max-width: 900px) {
     .research-entry:has(.research-figure) { grid-template-columns: 3rem minmax(0, 1fr); }
