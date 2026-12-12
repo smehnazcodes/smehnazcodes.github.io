@@ -255,7 +255,7 @@
 }
 
 .publications ol.bibliography li { margin-bottom: 1rem; }
-.citation-count { margin-left: .5rem; font-size: .85rem; color: var(--global-text-color-light); }
+#publications h2 .total-citations { margin-left: .75rem; font-size: 1rem; color: var(--global-text-color-light); vertical-align: middle; }
 .honors-list { list-style: none; padding: 0; }
 .honors-list li { margin-bottom: .75rem; }
 .honors-list .honor-year { display: inline-block; min-width: 3.5rem; color: var(--global-theme-color); font-weight: 500; }
