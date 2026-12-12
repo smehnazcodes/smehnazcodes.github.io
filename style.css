@@ -4,7 +4,7 @@
 .about-detail-card { background: color-mix(in srgb, var(--global-card-bg-color) 72%, transparent); }
 #about .research-emphasis { font-weight: 700; }
 .profile img { aspect-ratio: 1; object-fit: cover; object-position: 50% 22%; }
-#experience, #publications, #honors, #projects, #day-in-my-life, #contact { margin-top: 2rem; }
+#experience, #publications, #honors, #involvement, #projects, #day-in-my-life, #contact { margin-top: 2rem; }
 .day-video { max-width: 720px; margin: 0 auto; }
 .project-card { margin-bottom: 1.25rem; }
 .timeline-content h3, .project-card h3 { font-size: 1.25rem; }
@@ -259,15 +259,15 @@
 #publications h2 .total-citations { margin-left: .75rem; font-size: 1rem; color: var(--global-text-color-light); vertical-align: middle; }
 .honors-list { list-style: none; padding: 0; }
 .honors-list li { margin-bottom: .75rem; }
-.honors-list .honor-year { display: inline-block; min-width: 3.5rem; color: var(--global-theme-color); font-weight: 500; }
-.honors-list .honor-meta { display: block; margin-left: 3.5rem; font-size: .9rem; color: var(--global-text-color-light); }
+.honors-list .honor-year { display: inline-block; min-width: 4.6rem; color: var(--global-theme-color); font-weight: 500; }
+.honors-list .honor-meta { display: block; margin-left: 4.6rem; font-size: .9rem; color: var(--global-text-color-light); }
 .timeline-content p.timeline-detail { margin: .25rem 0 0; font-size: .85rem; color: var(--global-text-color-light); }
 
 /* Profile photo flips into a globe (globe.js). */
 .globe-flip .flip-inner { position: relative; perspective: 1200px; }
 .globe-flip .flip-front, .globe-flip .flip-back {
     backface-visibility: hidden;
-    transition: transform .8s ease-in-out;
+    transition: transform .6s ease-in-out;
 }
 .globe-flip .flip-back {
     position: absolute;
