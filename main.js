@@ -130,6 +130,7 @@ window.addEventListener("resize", packProjects);
 
 // Play the day-in-my-life video while it is on screen; browsers only allow muted autoplay.
 const dayVideo = document.querySelector("#day-in-my-life video");
+if (dayVideo) dayVideo.defaultPlaybackRate = dayVideo.playbackRate = 1.5;
 if (dayVideo && "IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => {
         if (entry.isIntersecting) dayVideo.play().catch(() => {});
