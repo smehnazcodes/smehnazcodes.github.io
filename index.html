@@ -19,7 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="vendor/al-folio/main.css?v=31">
-    <link rel="stylesheet" href="style.css?v=36">
+    <link rel="stylesheet" href="style.css?v=37">
     <script src="main.js?v=35" defer></script>
     <script src="globe.js?v=31" defer></script>
 </head>
@@ -40,8 +40,8 @@
                     <li class="nav-item active"><a class="nav-link" href="#about" aria-current="location">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
                     <li class="nav-item"><a class="nav-link" href="#honors">Honors</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#press">Writing</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#press">Writing</a></li>
                     <li class="nav-item"><a class="nav-link" href="#day-in-my-life">My Day</a></li>
                     <li><button type="button" id="light-toggle" aria-label="Dark mode" aria-pressed="false" hidden><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button></li>
                 </ul>
@@ -225,33 +225,6 @@
             </ol>
         </section>
 
-        <section id="press" aria-labelledby="press-heading">
-            <h2 id="press-heading">Writing</h2>
-            <ul class="press-group">
-                <li>
-                    <a href="https://thefinancialexpress.com.bd/sci-tech/how-does-ai-contribute-to-the-climate-challenge">How does AI contribute to the climate challenge?</a>
-                    <p>The Financial Express &middot; <time datetime="2024-04-06">Apr 6, 2024</time></p>
-                </li>
-                <li>
-                    <a href="https://thefinancialexpress.com.bd/sci-tech/how-brainwaves-control-robots">How brainwaves control robots</a>
-                    <p>The Financial Express &middot; <time datetime="2024-02-18">Feb 18, 2024</time></p>
-                </li>
-                <li>
-                    <a href="https://thefinancialexpress.com.bd/education/article/a-triumph-in-underwater-robotics-at-robosub-2023">A triumph in underwater robotics at Robosub 2023</a>
-                    <p>The Financial Express &middot; <time datetime="2023-11-09">Nov 9, 2023</time></p>
-                </li>
-            </ul>
-        </section>
-
-        <!-- Involvement Section -->
-        <section id="involvement">
-            <h2>Leadership &amp; Involvement</h2>
-            <ul class="honors-list">
-                <li><span class="honor-year">2026</span><strong>General Officer</strong>, IEEE Women in Engineering, TTU<span class="honor-meta">Sep 2026 &ndash; Present</span></li>
-                <li><span class="honor-year">2025</span><strong>General Officer</strong>, TTU IEEE Student Branch<span class="honor-meta">Sep 2025 &ndash; Nov 2025</span></li>
-            </ul>
-        </section>
-
         <!-- Projects Section -->
         <section id="projects" class="projects">
             <h2>Projects</h2>
@@ -288,6 +261,40 @@
                         <p class="card-text">Affordable, eco-friendly faucet filter engineered to remove microplastics and pollutants without electricity.</p>
                         <p class="mb-0 text-muted small">Eco-Tech &middot; Sustainability</p>
                     </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="press" aria-labelledby="press-heading">
+            <h2 id="press-heading">Writing</h2>
+            <div class="portfolio-cards">
+                <a class="portfolio-card" href="https://thefinancialexpress.com.bd/sci-tech/how-does-ai-contribute-to-the-climate-challenge">
+                    <h3>How does AI contribute to the climate challenge?</h3>
+                    <p class="portfolio-card-meta">The Financial Express &middot; <time datetime="2024-04-06">Apr 6, 2024</time></p>
+                </a>
+                <a class="portfolio-card" href="https://thefinancialexpress.com.bd/sci-tech/how-brainwaves-control-robots">
+                    <h3>How brainwaves control robots</h3>
+                    <p class="portfolio-card-meta">The Financial Express &middot; <time datetime="2024-02-18">Feb 18, 2024</time></p>
+                </a>
+                <a class="portfolio-card" href="https://thefinancialexpress.com.bd/education/article/a-triumph-in-underwater-robotics-at-robosub-2023">
+                    <h3>A triumph in underwater robotics at Robosub 2023</h3>
+                    <p class="portfolio-card-meta">The Financial Express &middot; <time datetime="2023-11-09">Nov 9, 2023</time></p>
+                </a>
+            </div>
+        </section>
+
+        <section id="involvement" aria-labelledby="involvement-heading">
+            <h2 id="involvement-heading">Leadership &amp; Involvement</h2>
+            <div class="portfolio-cards">
+                <article class="portfolio-card">
+                    <h3>General Officer</h3>
+                    <p>IEEE Women in Engineering, TTU</p>
+                    <p class="portfolio-card-meta"><time datetime="2026-09">Sep 2026</time> &ndash; Present</p>
+                </article>
+                <article class="portfolio-card">
+                    <h3>General Officer</h3>
+                    <p>TTU IEEE Student Branch</p>
+                    <p class="portfolio-card-meta"><time datetime="2025-09">Sep 2025</time> &ndash; <time datetime="2025-11">Nov 2025</time></p>
                 </article>
             </div>
         </section>

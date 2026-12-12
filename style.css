@@ -257,10 +257,6 @@
 
 .publications ol.bibliography li { margin-bottom: 1rem; }
 #research .total-citations { margin-left: .75rem; font-size: 1rem; color: var(--global-text-color-light); vertical-align: middle; }
-.honors-list { list-style: none; padding: 0; }
-.honors-list li { margin-bottom: .75rem; }
-.honors-list .honor-year { display: inline-block; min-width: 4.6rem; color: var(--global-theme-color); font-weight: 500; }
-.honors-list .honor-meta { display: block; margin-left: 4.6rem; font-size: .9rem; color: var(--global-text-color-light); }
 .timeline-content p.timeline-detail { margin: .25rem 0 0; font-size: .85rem; color: var(--global-text-color-light); }
 
 /* Profile photo flips into a globe (globe.js). */
@@ -407,20 +403,26 @@
     .honor-location { width: min(62%, 10.5rem); min-height: 0; margin: -.75rem 0 -.4rem auto; }
 }
 
-.press-group {
+.portfolio-cards {
     display: grid;
-    gap: .75rem;
-    margin: 0;
-    padding: 1rem 1.2rem;
-    list-style: none;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1rem;
+}
+.portfolio-card {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    padding: 1.1rem 1.25rem;
     border: 1px solid var(--global-divider-color);
     border-radius: .5rem;
     background: var(--global-card-bg-color);
 }
-.press-group li + li { padding-top: .75rem; border-top: 1px solid var(--global-divider-color); }
-.press-group a { font-weight: 500; text-decoration: underline; text-underline-offset: .15em; }
-.press-group p { margin: .2rem 0 0; font-size: .9rem; }
-.press-group a + p { color: var(--global-text-color-light); }
+.portfolio-card h3 { margin: 0; font-size: 1.08rem; font-weight: 700; line-height: 1.4; }
+.portfolio-card p { margin: 0; }
+.portfolio-card .portfolio-card-meta { margin-top: auto; padding-top: .3rem; color: var(--global-text-color-light); font-size: .85rem; }
+a.portfolio-card { color: var(--global-text-color); text-decoration: none; }
+a.portfolio-card:hover, a.portfolio-card:focus-visible { color: var(--global-theme-color); border-color: currentColor; }
+a.portfolio-card:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
 .research-entry:has(.research-figure) { grid-template-columns: minmax(0, 5fr) 3rem minmax(0, 7fr); align-items: center; }
 .research-figure img { display: block; width: 100%; }
