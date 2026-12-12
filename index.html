@@ -1,189 +1,194 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samia Mehnaz | Electrical Engineering Portfolio</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="style.css">
+    <title>Samia Mehnaz | Electrical Engineering Student, Texas Tech University</title>
+    <meta name="description" content="Samia Mehnaz is an Electrical Engineering undergraduate at Texas Tech University with research experience in application-based advanced materials and machine learning. International Robot Olympiad Gold and Silver Medalist.">
+    <meta name="author" content="Samia Mehnaz">
+    <link rel="icon" href="data:,">
+    <link rel="canonical" href="https://smehnazcodes.github.io/">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Samia Mehnaz | Electrical Engineering Student">
+    <meta property="og:description" content="Electrical Engineering undergraduate at Texas Tech University researching advanced materials and machine learning.">
+    <meta property="og:url" content="https://smehnazcodes.github.io/">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" integrity="sha256-DF7Zhf293AJxJNTmh5zhoYYIMs2oXitRfBjY+9L//AY=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="vendor/al-folio/main.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
 </head>
-<body>
-
-    <nav class="navbar">
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#research">Research</a></li>
-            <li><a href="#awards">Awards</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+<body class="fixed-top-nav sticky-bottom-footer">
+    <nav class="navbar navbar-light navbar-expand-sm fixed-top" aria-label="Main navigation">
+        <div class="container">
+            <div class="navbar-brand social">
+                <a aria-label="Email" href="mailto:samehnaz@ttu.edu"><i class="fas fa-envelope"></i></a>
+                <a aria-label="Google Scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=pHT_p_gAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
+                <a aria-label="GitHub" href="https://github.com/smehnazcodes" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                <a aria-label="LinkedIn" href="https://www.linkedin.com/in/smehnaz" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <button class="navbar-toggler collapsed ml-auto" type="button" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false">
+                <span class="icon-bar top-bar"></span><span class="icon-bar middle-bar"></span><span class="icon-bar bottom-bar"></span>
+            </button>
+            <div class="collapse navbar-collapse text-right" id="navigation">
+                <ul class="navbar-nav ml-auto flex-nowrap">
+                    <li class="nav-item active"><a class="nav-link" href="#about" aria-current="location">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#honors">Honors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li><button type="button" id="light-toggle" aria-label="Dark mode" aria-pressed="false" hidden><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button></li>
+                </ul>
+            </div>
+        </div>
     </nav>
-
-    <section id="about" class="hero">
-        <div class="hero-content">
-            <span class="badge">Texas Tech University</span>
-            <h1>Hi, I'm <span class="highlight">Samia Mehnaz</span></h1>
-            <h2>Electrical Engineering Student</h2>
-            <p>I am a sophomore undergraduate student at Texas Tech University with hands-on research experience in application-based advanced materials and machine learning. International Robot Olympiad Gold & Silver Medalist with a passion for autonomous systems and AI applications.</p>
-            <p class="personal-touch">Outside of academics and engineering, I enjoy reading, watching podcasts, listening to music, traveling, and actively exploring new outdoor activities.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">View My Work</a>
-                <a href="mailto:samehnaz@ttu.edu" class="btn secondary-btn"><i class="fa-solid fa-envelope"></i> Contact Me</a>
-            </div>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/smehnaz" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://scholar.google.com/citations?user=pHT_p_gAAAAJ&hl=en&authuser=3" target="_blank" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
-                <a href="https://github.com/smehnazcodes" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="tel:8067026628" title="Phone"><i class="fa-solid fa-phone"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <section id="research" class="section">
-        <h2 class="section-title">Research Experience & Publications</h2>
-        
-        <div class="section-subtitle-container">
-            <h3 class="subsection-heading"><i class="fa-solid fa-flask"></i> Ongoing Lab Experience</h3>
-        </div>
-
-        <div class="experience-timeline">
-            <div class="experience-card">
-                <div class="exp-header">
-                    <h3>Undergraduate Research Assistant</h3>
-                    <span class="exp-date">October 2024 – Present</span>
-                </div>
-                <p class="lab-title">ECE Department | Texas Tech University</p>
-                <p class="exp-supervisor"><strong>Advisor:</strong> Dr. Zhou Lyu</p>
-                <p class="exp-focus"><strong>Focus:</strong> Application-Based Advanced Materials Research</p>
+    <progress id="progress" value="0" max="1" aria-label="Page reading progress"></progress>
+    <main class="container mt-5 post">
+        <header id="about">
+            <h1>Samia <strong class="font-weight-bold">Mehnaz</strong></h1>
+            <p class="desc profile-subtitle">Electrical Engineering Student @ <b class="profile-subtitle__accent">Texas Tech University</b></p>
+            <p>I am a sophomore undergraduate student in Electrical Engineering at Texas Tech University with hands-on research experience in <strong class="research-emphasis">application-based advanced materials</strong> and <strong class="research-emphasis">machine learning</strong>. I am an International Robot Olympiad Gold &amp; Silver Medalist with a passion for <strong class="research-emphasis">autonomous systems</strong> and <strong class="research-emphasis">AI applications</strong>.</p>
+            <p>Outside of academics and engineering, I enjoy reading, watching podcasts, listening to music, traveling, and actively exploring new outdoor activities.</p>
+        </header>
+        <div class="about-details">
+            <section id="interests" class="about-detail-card">
+                <h2>Research Interests</h2>
                 <ul>
-                    <li>Perform chemical synthesis of novel advanced materials for electronic and energy applications.</li>
-                    <li>Conduct thermal and optical characterization tests to evaluate material performance and properties.</li>
-                    <li>Analyze literature, contribute to experimental design, and regularly present findings during lab group meetings.</li>
+                    <li>Application-based advanced materials</li>
+                    <li>Machine learning for materials</li>
+                    <li>Autonomous systems and robotics</li>
+                    <li>AI applications</li>
                 </ul>
-            </div>
-
-            <div class="experience-card upcoming">
-                <div class="exp-header">
-                    <h3>Undergraduate Research Assistant (Incoming)</h3>
-                    <span class="exp-date">August 2026 – Present</span>
-                </div>
-                <p class="lab-title">Mechanical Engineering Department | Texas Tech University</p>
-                <p class="exp-supervisor"><strong>Advisor:</strong> Dr. Ahmad Zeeshan</p>
-                <p class="exp-focus"><strong>Focus:</strong> Machine Learning Aspects of Materials</p>
+            </section>
+            <section id="education" class="about-detail-card about-detail-card--education">
+                <h2>Education</h2>
                 <ul>
-                    <li>Applying machine learning models and data-driven methods to analyze and predict material behavior.</li>
-                    <li>Integrating computational tools with experimental insights to accelerate materials discovery.</li>
+                    <li><strong>B.S. in Electrical Engineering</strong> (Present)<span class="about-detail-meta">Texas Tech University, USA</span></li>
                 </ul>
-            </div>
+            </section>
+            <section id="skills" class="about-detail-card">
+                <h2>Skills</h2>
+                <ul>
+                    <li><strong>Programming:</strong> C, C++, Python, HTML</li>
+                    <li><strong>Hardware &amp; Tools:</strong> Arduino IDE, Chemical Synthesis, Optical/Thermal Characterization, MS Office Suite</li>
+                    <li><strong>Languages:</strong> Bangla (Native), English (Fluent), Hindi</li>
+                </ul>
+            </section>
         </div>
+        <section id="publications" class="publications">
+            <div class="d-flex flex-wrap align-items-baseline justify-content-between mb-3">
+                <h2 class="mb-0">Publications</h2>
+                <a href="https://scholar.google.com/citations?user=pHT_p_gAAAAJ&amp;hl=en" target="_blank" rel="noopener">See all publications &rarr;</a>
+            </div>
+            <h2 class="bibliography">2025</h2>
+            <ol class="bibliography">
+                <li class="row">
+                    <div class="col-12">
+                        <div class="title">Rice Leaf Disease Detection: A Comparative Study Between CNN, Transformer and Non-neural Network Architectures</div>
+                        <div class="author"><em>Samia Mehnaz</em> and Md Touhidul Islam</div>
+                        <div class="periodical"><em>arXiv preprint arXiv:2501.06740, 2025</em></div>
+                        <p class="mb-1">Evaluates computer vision architectures for agricultural disease identification.</p>
+                        <div class="links"><a class="btn btn-sm z-depth-0" href="https://arxiv.org/abs/2501.06740" target="_blank" rel="noopener">arXiv</a><span class="citation-count"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> 13 citations</span></div>
+                    </div>
+                </li>
+            </ol>
+        </section>
 
-        <div class="section-subtitle-container" style="margin-top: 50px;">
-            <h3 class="subsection-heading"><i class="fa-solid fa-book-bookmark"></i> Peer-Reviewed Publications & Preprints</h3>
+        <!-- Experience Section -->
+        <section id="experience">
+            <div class="section-header">
+                <h2>Experience</h2>
+            </div>
+            <div class="month-timeline">
+                <div class="month-axis" aria-hidden="true"></div>
+                <ol class="experience-timeline">
+                <li class="role-span right">
+                    <svg class="role-brace" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 100" preserveAspectRatio="none">
+  <path d="M1 0 Q10 0 10 10 V40 Q10 50 19 50 Q10 50 10 60 V90 Q10 100 1 100" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/>
+</svg>
+                    <div class="timeline-content">
+                        <p class="timeline-date"><time datetime="2026-08">Aug 2026</time> – Present</p>
+                        <h3>Undergraduate Research Assistant</h3>
+                        <h4>Mechanical Engineering, Texas Tech University <span class="location">Advisor: Dr. Ahmad Zeeshan</span></h4>
+                        <p class="timeline-detail">Machine learning aspects of materials</p>
+                    </div>
+                </li>
+                <li class="role-span left">
+                    <svg class="role-brace" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 100" preserveAspectRatio="none">
+  <path d="M1 0 Q10 0 10 10 V40 Q10 50 19 50 Q10 50 10 60 V90 Q10 100 1 100" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/>
+</svg>
+                    <div class="timeline-content">
+                        <p class="timeline-date"><time datetime="2024-10">Oct 2024</time> – Present</p>
+                        <h3>Undergraduate Research Assistant</h3>
+                        <h4>ECE Department, Texas Tech University <span class="location">Advisor: Dr. Zhou Lyu</span></h4>
+                        <p class="timeline-detail">Application-based advanced materials research</p>
+                    </div>
+                </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Honors Section -->
+        <section id="honors">
+            <h2>Honors &amp; Achievements</h2>
+            <ul class="honors-list">
+                <li><span class="honor-year">2023</span><span aria-hidden="true">&#129352;</span> <strong>Silver Medalist</strong>, 25th International Robot Olympiad (IRO)<span class="honor-meta">Athens, Greece</span></li>
+                <li><span class="honor-year">2022</span><span aria-hidden="true">&#129351;</span> <strong>Gold Medalist</strong>, 24th International Robot Olympiad (IRO)<span class="honor-meta">Phuket, Thailand</span></li>
+                <li><span class="honor-year">2022</span><span aria-hidden="true">&#127942;</span> <strong>Top 250 Teams</strong>, Blue Ocean Entrepreneurship Competition<span class="honor-meta">Top 15% out of 1600+ global teams</span></li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <p>Browse more projects on <a href="https://github.com/smehnazcodes" target="_blank" rel="noopener">GitHub</a>.</p>
+            <div class="project-cards">
+                <article class="card hoverable">
+                    <div class="card-body">
+                        <h3 class="card-title">Autonomous Stretcher</h3>
+                        <span class="project-label">Paralympic Games Robotics</span>
+                        <p class="card-text">Medical transport robot equipped with temperature sensors to monitor injured athletes in real time.</p>
+                        <p class="mb-0 text-muted small">Robotics &middot; Sensors &middot; Arduino</p>
+                    </div>
+                </article>
+                <article class="card hoverable">
+                    <div class="card-body">
+                        <h3 class="card-title">Fire Fighter Car</h3>
+                        <span class="project-label">Smart City Robotics</span>
+                        <p class="card-text">Autonomous vehicle designed for rapid fire detection and localized suppression using smart sensor arrays.</p>
+                        <p class="mb-0 text-muted small">Autonomous &middot; Robotics &middot; C++</p>
+                    </div>
+                </article>
+                <article class="card hoverable">
+                    <div class="card-body">
+                        <h3 class="card-title">PURINE Non-Electric Filter</h3>
+                        <span class="project-label">Sustainability</span>
+                        <p class="card-text">Affordable, eco-friendly faucet filter engineered to remove microplastics and pollutants without electricity.</p>
+                        <p class="mb-0 text-muted small">Eco-Tech &middot; Sustainability</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <div id="contact" class="social text-center my-5">
+            <div class="contact-icons">
+                <a aria-label="Email" href="mailto:samehnaz@ttu.edu"><i class="fas fa-envelope"></i></a>
+                <a aria-label="Google Scholar" href="https://scholar.google.com/citations?user=pHT_p_gAAAAJ&amp;hl=en" rel="noopener" target="_blank" title="Google Scholar"><i aria-hidden="true" class="fas fa-graduation-cap"></i></a>
+                <a aria-label="GitHub" href="https://github.com/smehnazcodes" rel="noopener" target="_blank"><i class="fab fa-github"></i></a>
+                <a aria-label="LinkedIn" href="https://www.linkedin.com/in/smehnaz" rel="noopener" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a aria-label="Phone" href="tel:8067026628"><i class="fas fa-phone"></i></a>
+            </div>
+            <p class="contact-note">I am actively exploring internship opportunities in Electrical Engineering, Materials Science, and Robotics. Feel free to get in touch.</p>
         </div>
-
-        <div class="publications-list">
-            <div class="research-card">
-                <h3>Rice Leaf Disease Detection: A Comparative Study Between CNN, Transformer and Non-neural Network Architectures</h3>
-                <div class="citation-box">
-                    <p class="citation-text"><strong>Citation:</strong> Mehnaz, S., & Islam, M. T. (2025). Rice Leaf Disease Detection: A Comparative Study Between CNN, Transformer and Non-neural Network Architectures. <em>arXiv preprint arXiv:2501.06740</em>.</p>
-                </div>
-                <p class="pub-desc">Evaluates computer vision architectures for agricultural disease identification.</p>
-                <div class="pub-footer">
-                    <a href="https://arxiv.org/abs/2501.06740" target="_blank" class="paper-link">View Paper on ArXiv <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                    <span class="citation-badge"><i class="fa-solid fa-quote-right"></i> 13 Citations</span>
-                </div>
-            </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            &copy; 2026 Samia Mehnaz. Built with <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a>.
         </div>
-    </section>
-
-    <section id="awards" class="section">
-        <h2 class="section-title">Honors & Achievements</h2>
-        <div class="awards-grid">
-            <div class="award-card gold">
-                <i class="fa-solid fa-trophy award-icon"></i>
-                <h3>Gold Medalist</h3>
-                <p>24th International Robot Olympiad (IRO) 2022</p>
-                <span>Phuket, Thailand</span>
-            </div>
-            <div class="award-card silver">
-                <i class="fa-solid fa-medal award-icon"></i>
-                <h3>Silver Medalist</h3>
-                <p>25th International Robot Olympiad (IRO) 2023</p>
-                <span>Athens, Greece</span>
-            </div>
-            <div class="award-card highlight-card">
-                <i class="fa-solid fa-award award-icon"></i>
-                <h3>Top 250 Teams</h3>
-                <p>Blue Ocean Entrepreneurship Competition 2022</p>
-                <span>Top 15% out of 1600+ Global Teams</span>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="section">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <h3>Autonomous Stretcher</h3>
-                <p class="category">Paralympic Games Robotics</p>
-                <p>Medical transport robot equipped with temperature sensors to monitor injured athletes in real time.</p>
-                <div class="tags">
-                    <span>Robotics</span><span>Sensors</span><span>Arduino</span>
-                </div>
-            </div>
-            <div class="project-card">
-                <h3>Fire Fighter Car</h3>
-                <p class="category">Smart City Robotics</p>
-                <p>Autonomous vehicle designed for rapid fire detection and localized suppression using smart sensor arrays.</p>
-                <div class="tags">
-                    <span>Autonomous</span><span>Robotics</span><span>C++</span>
-                </div>
-            </div>
-            <div class="project-card">
-                <h3>PURINE Non-Electric Filter</h3>
-                <p class="category">Sustainability</p>
-                <p>Affordable, eco-friendly faucet filter engineered to remove microplastics and pollutants without electricity.</p>
-                <div class="tags">
-                    <span>Eco-Tech</span><span>Sustainability</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="section">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-container">
-            <div class="skill-group">
-                <h3><i class="fa-solid fa-code"></i> Languages</h3>
-                <p>C, C++, Python, HTML</p>
-            </div>
-            <div class="skill-group">
-                <h3><i class="fa-solid fa-microchip"></i> Hardware & Tools</h3>
-                <p>Arduino IDE, Chemical Synthesis, Optical/Thermal Characterization, MS Office Suite</p>
-            </div>
-            <div class="skill-group">
-                <h3><i class="fa-solid fa-language"></i> Languages Spoken</h3>
-                <p>Bangla (Native), English (Fluent), Hindi</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-box">
-            <p>I am actively exploring competitive internship opportunities in Electrical Engineering, Materials Science, and Robotics where I can leverage my research background to deliver impactful solutions.</p>
-            <a href="mailto:samehnaz@ttu.edu" class="btn primary-btn"><i class="fa-solid fa-envelope"></i> Email Me (samehnaz@ttu.edu)</a>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Samia Mehnaz.</p>
     </footer>
 
 </body>
