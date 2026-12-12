@@ -5,6 +5,7 @@
 #about .research-emphasis { font-weight: 700; }
 .profile img { aspect-ratio: 1; object-fit: cover; object-position: 50% 22%; }
 #research, #honors, #press, #involvement, #projects, #day-in-my-life, #contact { margin-top: 2rem; }
+#involvement-heading, #press-heading { font-size: 1.6rem; }
 .day-video { max-width: 720px; margin: 0 auto; }
 .project-card { margin-bottom: 1.25rem; }
 .timeline-content h3, .project-card h3 { font-size: 1.25rem; }
